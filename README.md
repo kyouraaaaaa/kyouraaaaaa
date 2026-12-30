@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Rafif Falih — cybersecurity, code and curiosity" />
+  <img src="./assets/anime-dashboard.png" width="100%" alt="Rafif Falih's cozy anime workspace: a silver-haired, violet-eyed anime character at a developer desk, with cybersecurity interests and contact panels." />
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 <br />
 
-### A little about me
+### About me
 
 I'm **Rafif**, a builder with an interest in **cybersecurity**. I like understanding how applications work, where they can fail, and how to make them better.
 
@@ -18,12 +18,7 @@ This is where I share my projects, experiments, and learning along the way.
 
 <br />
 
-<img src="./assets/interests.svg" width="100%" alt="Interests: web application security, secure development, and hands-on learning" />
-
-<br />
-<br />
-
-### Things I've been working on
+### Projects &amp; experiments
 
 <table>
   <tr>
@@ -32,10 +27,10 @@ This is where I share my projects, experiments, and learning along the way.
         <img src="./assets/project-smk.svg" width="100%" alt="SMK Tiara Nusa Apps V2 — application project. View repository." />
       </a>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kyouraaaaaa/claude-action-test">
-        <img src="./assets/project-claude.svg" width="100%" alt="Claude Action Test — GitHub workflow experiment. View repository." />
-      </a>
+    <td width="50%" valign="middle">
+      <h3>SMK Tiara Nusa Apps V2</h3>
+      <p>An application project and part of my development journey.</p>
+      <p><a href="https://github.com/kyouraaaaaa/smktiaranusaappsV2">Explore the repository →</a></p>
     </td>
   </tr>
 </table>
@@ -47,6 +42,6 @@ More about my work at **[rafifalih.my.id →](https://rafifalih.my.id/)**
 ---
 
 <p align="center">
-  <sub>Always curious. Always learning.</sub><br />
+  <sub>Build. Learn. Repeat.</sub><br />
   <sub><a href="https://www.linkedin.com/in/kyouraaaa">LinkedIn</a> &nbsp; · &nbsp; <a href="https://rafifalih.my.id/">Portfolio</a></sub>
 </p>

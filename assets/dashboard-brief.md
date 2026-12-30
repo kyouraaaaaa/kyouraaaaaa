@@ -1,0 +1,16 @@
+# Anime dashboard artwork
+
+Generated with the built-in imagegen tool using the two user-provided reference images: the workspace dashboard as the edit target, and the anime portrait as the character reference.
+
+The green square grid is part of the illustration, rather than a live contribution widget.
+
+## Generation prompt
+
++Use case: compositing.
+Asset type: finished landscape GitHub profile dashboard artwork, about 1600 by 1000, not a browser screenshot.
+Input image 1 (first referenced path): EDIT TARGET, the cozy pixel-art developer workspace and dashboard screenshot. Preserve its main layout, intimate room atmosphere, green softly glowing rounded outer border, warm lamps, plants, bookshelves, nighttime city window with crescent moon, desk monitors, black cat, and dark right-side stacked dashboard cards. Remove the clipped circular arrow overlay on the right edge. Expand at high resolution with sharp clear details.
+Input image 2 (second referenced path): CHARACTER IDENTITY reference. Replace the male seated developer in the edit target with this exact recognizable anime girl: very long silver-white hair, violet eyes, side braid and round white/purple hair ornament, pale white-and-lavender high-collared outfit with purple gem accents. Place her in the desk chair with hands naturally on the keyboard, upper torso turned three-quarters toward the viewer so her face, eyes and hair ornament are clearly visible. Keep the long silver hair flowing down the back of the chair. Wholesome fully clothed, focused expression. Render the whole scene in the target's richly detailed cozy anime/pixel-art style. This is not an avatar pasted over a face; naturally integrate her as the scene's character.
+Primary request: a GitHub README dashboard closely resembling image 1, personalized for Rafif Falih, with the anime character from image 2 in the central illustrated room. Dominant warm amber lamps, indigo night sky, soft violet on the character, and restrained green dashboard accents. Avoid generic cyberpunk shields or 3D locks.
+Dashboard typography: crisp legible clean sans-serif, three stacked dark cards on the right. Top card exact text: "Rafif Falih" then "kyouraaaaaa" then "Cybersecurity enthusiast". Middle card heading "CURRENT FOCUS" and three simple bullet lines "Web security", "Secure development", "Hands-on learning". Bottom card heading "FIND ME" then two lines "rafifalih.my.id" and "LinkedIn / kyouraaaa". Keep these cards readable and aligned with generous internal padding. Do not include weather, timestamps, percentages, or fabricated activity totals.
+Bottom-left overlay: mimic the reference's dark GitHub contribution-grid panel, using a tasteful decorative grid of softly luminous green squares; label it only "BUILD · LEARN · REPEAT". No numeric activity claims.
+Constraints: preserve the cozy illustrated room as the dominant main scene, about two-thirds of width; right dashboard one-third. The anime character must be prominent and unmistakably match the supplied reference. Finish is polished illustration plus clean dashboard typography; do not show an entire webpage, device frame, or browser chrome. Spell all requested text verbatim with no extra filler. No watermark, no huge hero name over the illustration, no neon security icon.
