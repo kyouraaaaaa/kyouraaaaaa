@@ -11,7 +11,7 @@
         </picture>
       </a>
       <!-- contributions:start -->
-<p><sub><b>990</b> contributions in the last year · <a href="https://github.com/kyouraaaaaa?tab=overview">View activity ↗</a></sub></p>
+<p><sub><b>986</b> contributions in the last year · <a href="https://github.com/kyouraaaaaa?tab=overview">View activity ↗</a></sub></p>
 <!-- contributions:end -->
     </td>
     <td width="40%" valign="top">
