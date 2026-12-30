@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-label="Interests: web security, secure development, and hands-on learning">
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="1" y="1" width="385" height="138" rx="12" fill="#132c30" stroke="#2c5556"/>
+    <rect x="408" y="1" width="385" height="138" rx="12" fill="#17283e" stroke="#304b70"/>
+    <rect x="815" y="1" width="384" height="138" rx="12" fill="#29253c" stroke="#504366"/>
+    <text x="28" y="46" fill="#8fbab6" font-size="16" letter-spacing="2">01 / INTEREST</text>
+    <text x="28" y="96" fill="#b4f4e4" font-size="28" font-weight="600">Web security</text>
+    <text x="435" y="46" fill="#8fa8c8" font-size="16" letter-spacing="2">02 / APPROACH</text>
+    <text x="435" y="96" fill="#c2ddff" font-size="28" font-weight="600">Secure development</text>
+    <text x="842" y="46" fill="#b0a1c3" font-size="16" letter-spacing="2">03 / MINDSET</text>
+    <text x="842" y="96" fill="#e0cef5" font-size="28" font-weight="600">Hands-on learning</text>
+  </g>
+</svg>

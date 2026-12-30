@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="310" viewBox="0 0 640 310" role="img" aria-labelledby="title">
+  <title id="title">Claude Action Test — GitHub workflow experiment</title>
+  <rect x="1" y="1" width="638" height="308" rx="14" fill="#1e293f" stroke="#3a4c6f"/>
+  <rect x="1" y="1" width="638" height="6" rx="3" fill="#82a4df"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="34" y="57" fill="#a1afcb" font-size="17" letter-spacing="2">WORKFLOW EXPERIMENT</text>
+    <text x="34" y="120" fill="#edf1fa" font-size="40" font-weight="600">Claude Action</text>
+    <text x="34" y="169" fill="#edf1fa" font-size="40" font-weight="600">Test</text>
+    <path d="M34 211H606" stroke="#3a4c6f"/>
+    <text x="34" y="267" fill="#bdd3fc" font-size="23" font-weight="600">View repository</text>
+    <path d="M568 269L589 248M572 248H589V265" fill="none" stroke="#bdd3fc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

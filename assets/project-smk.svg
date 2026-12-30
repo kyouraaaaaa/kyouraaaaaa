@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="310" viewBox="0 0 640 310" role="img" aria-labelledby="title">
+  <title id="title">SMK Tiara Nusa Apps V2 — application project</title>
+  <rect x="1" y="1" width="638" height="308" rx="14" fill="#122e32" stroke="#2e5357"/>
+  <rect x="1" y="1" width="638" height="6" rx="3" fill="#5db5a4"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="34" y="57" fill="#91b8b6" font-size="17" letter-spacing="2">APPLICATION PROJECT</text>
+    <text x="34" y="120" fill="#e7f5f2" font-size="40" font-weight="600">SMK Tiara Nusa</text>
+    <text x="34" y="169" fill="#e7f5f2" font-size="40" font-weight="600">Apps V2</text>
+    <path d="M34 211H606" stroke="#2e5357"/>
+    <text x="34" y="267" fill="#a8ead9" font-size="23" font-weight="600">View repository</text>
+    <path d="M568 269L589 248M572 248H589V265" fill="none" stroke="#a8ead9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
