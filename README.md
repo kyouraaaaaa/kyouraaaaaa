@@ -1,6 +1,6 @@
 <table width="100%">
   <tr>
-    <td width="60%" rowspan="3" valign="top" align="center">
+    <td width="60%" rowspan="2" valign="top" align="center">
       <img src="./assets/anime-workspace.png" width="100%" alt="The supplied silver-haired, violet-eyed anime character using a laptop in a cozy night-time workspace, with city views, books, plants, and a black cat." />
       <p><sub>BUILD &nbsp; · &nbsp; LEARN &nbsp; · &nbsp; REPEAT</sub></p>
       <h4>Contribution activity</h4>
@@ -19,16 +19,6 @@
       <p><code>kyouraaaaaa</code><br />Cybersecurity enthusiast &amp; builder.</p>
       <p>🟢 Web security<br />🔵 Secure development<br />🟣 Hands-on learning</p>
       <p><a href="https://rafifalih.my.id/">Portfolio ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/kyouraaaa">LinkedIn ↗</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>Recent commits</h3>
-      <!-- commits:start -->
-<p>🟢 <a href="https://github.com/kyouraaaaaa/kyouraaaaaa/commit/86a8205868bcb971fc0362eb11ea5cf427f94c03" title="Add cozy anime dashboard and remove Claude from featured projects">Add cozy anime dashboard and remove Claude …</a><br /><sub>Profile README · 2026-12-30</sub></p>
-<p>🟢 <a href="https://github.com/kyouraaaaaa/kyouraaaaaa/commit/72070e26503ff253a70c03b595aee71cf949ad46" title="Refresh profile with understated blue and teal visual design">Refresh profile with understated blue and t…</a><br /><sub>Profile README · 2026-12-30</sub></p>
-<p>🟢 <a href="https://github.com/kyouraaaaaa/kyouraaaaaa/commit/fbe9ee6e03ece079135ce9f3bd08646ba7b4fb7c" title="Add cybersecurity-themed profile README">Add cybersecurity-themed profile README</a><br /><sub>Profile README · 2026-12-30</sub></p>
-<!-- commits:end -->
     </td>
   </tr>
   <tr>
@@ -57,7 +47,7 @@ I'm **Rafif**, a builder with an interest in cybersecurity. I like understanding
 <details>
 <summary>About the dashboard data</summary>
 
-The contribution calendar uses GitHub's contribution data. Recent commits come from the public profile and SMK project repositories. Language percentages describe the SMK project, based on GitHub's language-byte counts; they are not skill ratings. Data refreshes daily through GitHub Actions.
+The contribution calendar uses GitHub's contribution data. Language percentages describe the SMK project, based on GitHub's language-byte counts; they are not skill ratings. Data refreshes daily through GitHub Actions.
 
 <!-- updated:start -->
 Last updated: 2026-12-30 (UTC).
