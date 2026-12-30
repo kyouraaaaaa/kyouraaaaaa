@@ -1,7 +1,7 @@
 <table width="100%">
   <tr>
     <td width="60%" rowspan="3" valign="top" align="center">
-      <img src="./assets/anime-portrait.png" width="100%" alt="Silver-haired anime character with violet eyes, from the supplied reference." />
+      <img src="./assets/anime-workspace.png" width="100%" alt="The supplied silver-haired, violet-eyed anime character using a laptop in a cozy night-time workspace, with city views, books, plants, and a black cat." />
       <p><sub>BUILD &nbsp; · &nbsp; LEARN &nbsp; · &nbsp; REPEAT</sub></p>
       <h4>Contribution activity</h4>
       <a href="https://github.com/kyouraaaaaa?tab=overview">
