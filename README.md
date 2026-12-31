@@ -11,7 +11,7 @@
         </picture>
       </a>
       <!-- contributions:start -->
-<p><sub><b>986</b> contributions in the last year · <a href="https://github.com/kyouraaaaaa?tab=overview">View activity ↗</a></sub></p>
+<p><sub><b>993</b> contributions in the last year · <a href="https://github.com/kyouraaaaaa?tab=overview">View activity ↗</a></sub></p>
 <!-- contributions:end -->
     </td>
     <td width="40%" valign="top">
@@ -50,7 +50,7 @@ I'm **Rafif**, a builder with an interest in cybersecurity. I like understanding
 The contribution calendar uses GitHub's contribution data. Language percentages describe the SMK project, based on GitHub's language-byte counts; they are not skill ratings. Data refreshes daily through GitHub Actions.
 
 <!-- updated:start -->
-Last updated: 2026-12-30 (UTC).
+Last updated: 2026-12-31 (UTC).
 <!-- updated:end -->
 
 </details>
